@@ -62,8 +62,8 @@
   .casehead{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--blue);color:#fff;margin:0 calc(-1 * var(--pad)) .5rem;padding:1.4rem var(--pad)}
   .casehead p{color:#dbe4ff;margin-top:.4rem}
   .casehead .logo{width:5.5rem;height:5.5rem;flex:none;object-fit:contain}
-  .casehead .boxed{background:#fff;padding:.35rem;border-radius:8px}
-  @media (max-width:560px){.casehead .logo{width:3.75rem;height:3.75rem}}
+  .casehead .wide{width:9rem;height:auto;border-radius:8px}
+  @media (max-width:560px){.casehead .logo{width:3.75rem;height:3.75rem}.casehead .wide{width:5.5rem;height:auto}}
   .row{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:1.5rem;border-top:1px solid var(--rule);padding:1.35rem 0}
   .casehead + .row{border-top:0}
   .field{font-weight:700;font-size:1rem;color:var(--accent)}
@@ -234,7 +234,7 @@ Decision Threshold: 35.93%</pre>
           <h2>What a scanner sees in a fake factory</h2>
           <p>ICS honeypot lab with Conpot</p>
         </div>
-        <img class="logo boxed" src="https://miro.medium.com/v2/resize:fit:320/format:webp/0*Uc57vPYv8iVVEV2l.jpg" alt="Conpot logo">
+        <img class="logo wide" src="https://miro.medium.com/v2/resize:fit:320/format:webp/0*Uc57vPYv8iVVEV2l.jpg" alt="Conpot logo">
       </div>
       <div class="row">
         <div class="field">The question</div>
