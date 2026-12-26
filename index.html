@@ -110,7 +110,8 @@
   .after{margin-top:1.25rem}
   @media (max-width:560px){.posts li{grid-template-columns:1fr;gap:.6rem}}
   .meet{display:flex;align-items:center;gap:1rem;margin-top:1.75rem;border-top:1px solid var(--rule);padding-top:1.5rem}
-  .meet img{width:4rem;height:4rem;flex:none}
+  .meet > a{flex:none}
+  .meet img{width:4rem;height:4rem;max-width:none;object-fit:cover}
   .meet a:first-child:hover{background:none}
   .gmail{display:inline-block;width:1.15em;height:1.15em;margin-right:.5em;vertical-align:-.2em;background:currentColor;
     -webkit-mask:url(https://cdn.jsdelivr.net/npm/simple-icons@13/icons/gmail.svg) center/contain no-repeat;mask:url(https://cdn.jsdelivr.net/npm/simple-icons@13/icons/gmail.svg) center/contain no-repeat}
