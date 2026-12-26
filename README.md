@@ -1,34 +1,35 @@
-# 🌐 Personal Website
-
-- Welcome to my personal portfolio website, designed to showcase my projects, certifications, skills, and professional background in a clean, accessible, and responsive format.
-
-## 🎯 Highlights
-
-- **💡 About Me** – Overview of my goals, values, and development philosophy
-- **💼 Projects** – Real-world work with visuals and descriptions
-- **📜 Certificates** – Verified achievements and ongoing learning
-- **📬 Contact** – Easily reach out via email, phone, or social links  
-
-## ✅ Key Features
-
-- **📱 Responsive & Mobile-Friendly Design**
-- **🌙 Dark Mode Toggle with smooth transitions**
-- **🧠 Accessible UX** – Semantic HTML, keyboard navigation, ARIA labels
-- **🔍 Image Zoom Modal for project and certificate previews**
-- **⚡ Fast & Lightweight** – Minimal dependencies, optimized for performance
-
-## 🚀 Live Demo  
-
-- Check it out here: **https://mohamedmostafa010.github.io/**  
-
-## 🛠 Technologies Used  
-
-- **HTML5** – Semantic markup
-- **CSS3** – Custom styling with dark mode support
-- **Vanilla JavaScript** – Interactive features
-- **GitHub Pages** – Free and reliable hosting
-
-## 📜 License  
-- This project is licensed under the **MIT License**. You are free to use and modify the **HTML and CSS** to create your own personal website. However, the content (resume, personal information, and related data) is specific to me and **not intended for reuse**.  
-
----
+# 🌐 Mohamed Mostafa Ali's Website
+ 
+**Live at [mohamedmostafa010.github.io](https://mohamedmostafa010.github.io/)**
+ 
+Instead of listing skills, this site opens a few case files. Each one walks through the question, the setup, the evidence, the response and where it fell short.
+ 
+## 🔎 What's inside
+ 
+| Section | What you'll find |
+|---|---|
+| **The drone that radar doesn't see** | DroneSentinel, real-time drone detection and tracking |
+| **Judging a program without running it** | ExeRay, static malware detection with machine learning |
+| **What a scanner sees in a fake factory** | An ICS honeypot built with Conpot |
+| **Security writing** | Selected articles on malware analysis, detection engineering and more |
+| **Proof of study** | eCIR and TryHackMe certificates |
+| **Contact** | Email, LinkedIn, GitHub and my resume |
+ 
+## ✨ Features
+ 
+- Works on phones and desktops
+- Light and dark themes, and your choice is remembered
+- Visible keyboard focus for navigating without a mouse
+ 
+## 🛠 Built with
+ 
+- A single `index.html` holding the HTML, CSS and a little JavaScript, with no build step
+- Space Grotesk and Inter fonts
+- Font Awesome and Simple Icons
+- Cloudflare Web Analytics
+- GitHub Pages hosting
+ 
+## 📜 License
+ 
+The code is under the [MIT License](LICENSE), so you're welcome to reuse the HTML and CSS for your own site. My resume, certificates, photos and personal details are not for reuse.
+ 
