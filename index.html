@@ -1,1514 +1,318 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mohamed Mostafa Ali | Cybersecurity, SOC &amp; Detection Engineering</title>
-  <meta name="description" content="eCIR-certified cybersecurity graduate focused on SOC operations, incident response, detection engineering, and security projects." />
-  <meta name="author" content="Mohamed Mostafa Ali" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Mohamed Mostafa Ali | Cybersecurity Portfolio" />
-  <meta property="og:description" content="SOC operations, detection engineering, and AI security projects." />
-  <meta property="og:image" content="https://mohamedmostafa010.github.io/assets/CV_image_2.jpeg" />
-  <meta property="og:url" content="https://mohamedmostafa010.github.io/" />
-  <meta name="twitter:card" content="summary" />
-  <!-- Cloudflare Web Analytics -->
-  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "83d7ac5606484ed1aa5a5ac701aa4747"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-  <!-- Favicon Links -->
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-  <link rel="manifest" href="assets/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans&display=swap"
-    rel="stylesheet"
-  />
-  <!-- Updated Font Awesome CDN -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-  />
-  <style>
-    /* Dark mode styles */
-    body.dark-mode {
-      background-color: #121212;
-      color: #e0e0e0;
-    }
-    
-    body.dark-mode h1,
-    body.dark-mode h2,
-    body.dark-mode h3 {
-      color: #ffffff;
-    }
-    
-    body.dark-mode a {
-      color: #64b5f6;
-    }
-    
-    body.dark-mode a:hover,
-    body.dark-mode a:focus {
-      color: #90caf9;
-    }
-    
-    body.dark-mode header {
-      background-color: #1e1e1e;
-      border-bottom-color: #333;
-    }
-    
-    body.dark-mode .project-item {
-      background-color: #1e1e1e;
-      border-color: #333;
-    }
-    
-    body.dark-mode .contact-form input,
-    body.dark-mode .contact-form textarea {
-      background-color: #2d2d2d;
-      border-color: #444;
-      color: #e0e0e0;
-    }
-    
-    body.dark-mode footer {
-      border-top-color: #333;
-      color: #aaa;
-    }
-    
-    /* Image modal styles */
-    .modal {
-      display: none;
-      position: fixed;
-      z-index: 1000;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0, 0, 0, 0.9);
-      overflow: auto;
-    }
-    
-    .modal-content {
-      margin: auto;
-      display: block;
-      max-width: 90%;
-      max-height: 90%;
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-    }
-    
-    .close {
-      position: absolute;
-      top: 15px;
-      right: 35px;
-      color: #f1f1f1;
-      font-size: 40px;
-      font-weight: bold;
-      transition: 0.3s;
-      cursor: pointer;
-    }
-    
-    .close:hover {
-      color: #bbb;
-    }
-    
-    /* Theme toggle button */
-    .theme-toggle {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #004080;
-      color: white;
-      border: none;
-      border-radius: 50%;
-      width: 50px;
-      height: 50px;
-      font-size: 20px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-      z-index: 100;
-    }
-    
-    .theme-toggle:hover {
-      background: #0073e6;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Mostafa Ali | Case files</title>
+<meta name="description" content="Three security projects by Mohamed Mostafa Ali: what was asked, what was built, what the evidence showed, and where it fell short.">
+<meta name="author" content="Mohamed Mostafa Ali">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Mostafa Ali | Case files">
+<meta property="og:description" content="What I built, what the evidence showed, and where it fell short.">
+<meta property="og:image" content="https://mohamedmostafa010.github.io/assets/CV_image_2.jpeg">
+<meta property="og:url" content="https://mohamedmostafa010.github.io/">
+<meta name="twitter:card" content="summary">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "83d7ac5606484ed1aa5a5ac701aa4747"}'></script>
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/space-grotesk@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<style>
+  :root{
+    --desk:#f3f6fb; --grid:#e2e9f6; --sheet:#ffffff; --ink:#0c1d4f; --soft:#4f5d80;
+    --rule:#d3dcef; --blue:#1a44d6; --accent:#1a44d6; --mark:#cfdcff; --pen:#b83c08; --term:#0c1d4f; --termink:#e3eaff;
+    color-scheme:light;
+  }
+  :root[data-theme="dark"]{
+    --desk:#0a1433; --grid:#132150; --sheet:#111e49; --ink:#e8eeff; --soft:#aab8e0;
+    --rule:#2b3d75; --accent:#9db8ff; --mark:#2c4bb0; --pen:#ffa270; --term:#060d26;
+    color-scheme:dark;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--desk);color:var(--ink);font:1rem/1.7 "Inter Variable",Arial,sans-serif;
+    background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+  h1,h2,h3,nav,.field,button,.button,figcaption{font-family:"Space Grotesk Variable",Arial,sans-serif}
+  h1,h2,h3{line-height:1.12;text-wrap:balance}
+  h1{color:var(--accent);font-size:clamp(2.2rem,5.4vw,3.9rem);font-weight:750;letter-spacing:-.015em}
+  h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:720}
+  h3{font-size:1.1rem;font-weight:650}
+  a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
+  main a{color:var(--accent)}
+  a:hover{background:var(--mark)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+  img{max-width:100%;height:auto;display:block}
+  .wrap{width:min(1000px,100% - 2.5rem);margin-inline:auto}
 
-    /* Project description list */
-    .project-description {
-      list-style-type: disc;
-      padding-left: 1.5rem;
-      margin: 1rem 0;
-    }
-    
-    .project-description li {
-      margin-bottom: 0.5rem;
-    }
-    
-    .github-icon-container {
-      text-align: center;
-      margin-top: 1rem;
-    }
-    
-    .github-icon {
-      font-size: 3rem;
-      color: #004080;
-      transition: color 0.3s ease, transform 0.3s ease;
-      cursor: pointer; /* Added for better mobile touch */
-      display: inline-block; /* Ensures cursor works properly */
-      padding: 0.5rem; /* Larger touch target for mobile */
-    }
-    
-    .github-icon:hover {
-      color: #0073e6;
-      transform: scale(1.1);
-    }
-    
-    body.dark-mode .github-icon {
-      color: #64b5f6;
-    }
-    
-    body.dark-mode .github-icon:hover {
-      color: #90caf9;
-    }
+  header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.25rem 0}
+  header strong{font-family:"Space Grotesk Variable",Arial,sans-serif}
+  nav{display:flex;gap:1.4rem;align-items:center;font-size:.95rem}
+  nav a{text-decoration:none}
+  button{background:none;border:1px solid var(--rule);color:var(--ink);border-radius:4px;padding:.25rem .7rem;cursor:pointer;font-size:.85rem}
 
-    /* CV Download Link */
-    .cv-download {
-      text-align: center;
-      margin-top: 1.5rem;
-    }
-    
-    .cv-download a {
-      display: inline-block;
-      padding: 0.8rem 1.5rem;
-      background-color: #004080;
-      color: white;
-      border-radius: 6px;
-      font-weight: bold;
-      transition: background-color 0.3s ease;
-    }
-    
-    .cv-download a:hover {
-      background-color: #0073e6;
-      color: black;
-      text-decoration: none;
-    }
-    
-    body.dark-mode .cv-download a {
-      background-color: #64b5f6;
-      color: #121212;
-    }
-    
-    body.dark-mode .cv-download a:hover {
-      background-color: #90caf9;
-    }
-  </style>
+  .intro{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center;padding:3rem 0 4.5rem}
+  .intro p{margin-top:1.25rem;max-width:36rem;font-size:1.2rem}
+  .intro img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:38% 40%;box-shadow:14px 14px 0 var(--blue)}
+
+  .case{--pad:clamp(1.1rem,4vw,2.75rem);background:var(--sheet);border:2px solid var(--blue);margin-bottom:3.5rem;padding:0 var(--pad) 2.5rem}
+  .case > h2,.case > h2 + p{background:var(--blue);color:#fff;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad)}
+  .case > h2{padding-block:1.6rem .4rem}
+  .case > h2 + p{color:#dbe4ff;padding-bottom:1.4rem;margin-bottom:.5rem}
+  .row{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:1.5rem;border-top:1px solid var(--rule);padding:1.35rem 0}
+  .case > h2 + p + .row{border-top:0}
+  .field{font-weight:700;font-size:1rem;color:var(--accent)}
+  .row p{max-width:39rem}
+  .row p + p,.row figure,.row pre,.row figure + p,.row pre + p,.row p + figure{margin-top:.9rem}
+  .row > div > figure:first-child{margin-top:0}
+  figure img{border:1px solid var(--rule);background:#fff}
+  figcaption{font-size:.85rem;color:var(--soft);margin-top:.4rem}
+  pre{background:var(--term);color:var(--termink);padding:1rem 1.2rem;overflow-x:auto;font:.85rem/1.55 ui-monospace,Consolas,monospace;border-radius:4px}
+  .broke .field{color:var(--pen)}
+  .hl{background:linear-gradient(transparent 58%,var(--mark) 58%)}
+  .yours{margin-top:1rem;border:2px dashed var(--pen);padding:.8rem 1rem;color:var(--pen);font-style:italic;max-width:39rem}
+  .case > .links{margin-top:.5rem}
+  .links{margin-top:.5rem;display:flex;gap:1.5rem;flex-wrap:wrap}
+
+  section.plain{padding:1.5rem 0 3rem}
+  section.plain > h2{border-bottom:3px solid var(--blue);padding-bottom:.6rem;margin-bottom:.5rem}
+  .list{list-style:none}
+  .list li{border-bottom:1px solid var(--rule);padding:1rem 0}
+  .list p{color:var(--soft);max-width:44rem}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-top:1.75rem}
+  .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:1.25rem}
+  .certs img{width:100%;aspect-ratio:1.4;object-fit:contain;background:#fff;border:1px solid var(--rule)}
+  .certs a:hover{background:none}
+  .certs a:hover img{border-color:var(--blue)}
+
+  footer{background:var(--blue);color:#fff;padding:3rem 0;margin-top:2rem}
+  footer .links{margin-top:1.25rem}
+  footer a:hover{color:#1a44d6;background:#fff}
+  footer a:focus-visible{outline-color:#fff}
+  .button{display:inline-block;background:#fff;color:#1a44d6;font-weight:700;padding:.7rem 1.3rem;text-decoration:none;border-radius:4px;margin-top:1.5rem}
+
+  @media (max-width:760px){
+    .intro{grid-template-columns:1fr;gap:2rem;padding:1.5rem 0 3rem}
+    .intro img{max-width:18rem;margin-inline:auto}
+    .row{grid-template-columns:1fr;gap:.5rem}
+    .two,.certs{grid-template-columns:1fr}
+  }
+</style>
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <ul class="nav-links">
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#contact">Contact Me</a></li>
-      </ul>
-    </nav>
-  </header>
 
-    <main>
-    <section id="about" class="section about-section">
-      <div class="about-header">
-        <h1>Mohamed Mostafa Ali</h1>
-        <p class="subtitle">eCIR-Certified Cybersecurity Graduate specializing in SOC Operations, Detection Engineering, and AI Security</p>
-      </div>
-      <div class="about-content">
-        <div class="profile-container">
-          <img src="assets/CV_image_2.jpeg" alt="Mohamed Mostafa" class="profile-photo" onclick="openModal(this)" />
-          <div class="quick-facts">
-            <div class="fact-item">
-              <i class="fas fa-certificate"></i>
-              <span><a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2" target="_blank" rel="noopener noreferrer">eCIR, Certified Incident Responder</a> (INE Security)</span>
-            </div>
-            <div class="fact-item">
-              <i class="fas fa-graduation-cap"></i>
-              <span>B.Sc. Computer Science (Cybersecurity), graduated Jun 2026</span>
-            </div>
-            <div class="fact-item">
-              <i class="fas fa-university"></i>
-              <span>Arab Academy for Science, Technology & Maritime Transport</span>
-            </div>
-            <div class="fact-item">
-              <i class="fas fa-chart-line"></i>
-              <span>GPA: 3.64/4.0 (Excellent with Honors)</span>
-            </div>
-            <div class="fact-item">
-              <i class="fas fa-medal"></i>
-              <span>Ranked 2nd in the Cybersecurity major</span>
-            </div>
-            <div class="fact-item">
-              <i class="fas fa-trophy"></i>
-              <span>Top 1% TryHackMe (310+ rooms and 40+ badges)</span>
-            </div>
-          </div>
-        </div>
-        
-        <div class="professional-summary">
-          <h2>Professional Summary</h2>
-          <p>Good defense starts with understanding the attack. That idea runs through my work, from honeypots and cloud red team labs to <strong>DroneSentinel</strong>, my graduation project, and <strong>ExeRay</strong>, a Windows malware classifier. SOC and SecOps internships showed me how teams detect and respond in practice, and teaching keeps my fundamentals sharp.</p>
-          
-          <div class="expertise-grid">
-            <div class="expertise-category">
-              <h3><i class="fas fa-shield-alt"></i> Security Domains</h3>
-              <p class="skills-list centered-text">SOC Operations, Incident Response, Detection Engineering, Threat Intelligence, Penetration Testing, Digital Forensics</p>
-            </div>
-            <div class="expertise-category">
-              <h3><i class="fas fa-code"></i> Technical Skills</h3>
-              <p class="skills-list centered-text">Python, Bash, PowerShell, Splunk, ELK Stack, Wireshark, Docker, Terraform, ML/AI</p>
-            </div>
-            <div class="expertise-category">
-              <h3><i class="fas fa-briefcase"></i> Experience</h3>
-              <p class="skills-list centered-text">Cybersecurity Instructor (Quantum AI), Teaching Assistant (AAST), SecOps Intern (BARQ Systems), SOC Analyst Intern (WE Innovate), IT Intern (Juhayna, NBE)</p>
-            </div>
-          </div>
-          
-          <p class="closing-statement">Open to SOC Analyst, Detection Engineering, and Incident Response roles, where I can apply my skills and contribute to innovative cybersecurity solutions.</p>
-        </div>
-        
-        <div class="cv-download">
-          <a href="assets/Mohamed_Mostafa_Ali_Cybersecurity_Resume.pdf" target="_blank" rel="noopener noreferrer">
-            <i class="fas fa-download"></i> Download Resume
-          </a>
-        </div>
-      </div>
-    </section>
+<header class="wrap">
+  <strong>Mohamed Mostafa Ali</strong>
+  <nav>
+    <a href="#cases">Case files</a>
+    <a href="#writing">Writing</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="theme">Dark mode</button>
+  </nav>
+</header>
 
-    <section id="common-links" class="section common-links-section">
-      <h2>Find me on</h2>
-      <div class="common-links">
-        <a href="https://linkedin.com/in/mohamedmostafaali" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        <a href="https://github.com/MohamedMostafa010" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://medium.com/@mohamedmostafa10110" target="_blank" rel="noopener noreferrer" aria-label="Medium">
-          <i class="fab fa-medium"></i>
-        </a>
-        <a href="https://tryhackme.com/p/mohamedmostafa11" target="_blank" rel="noopener noreferrer" aria-label="TryHackMe">
-          <img src="https://tryhackme.com/img/favicon.png" alt="TryHackMe" style="width:24px;height:24px;">
-        </a>
-      </div>
-    </section>
-
-    <section id="experience" class="section experience-section">
-      <h2>Experience</h2>
-      <div class="experience-list">
-        <article class="project-item experience-item">
-          <div class="experience-header">
-            <h3>Cybersecurity Instructor</h3>
-            <span class="experience-date">Nov 2026 – Present</span>
-          </div>
-          <p class="experience-org">Quantum AI</p>
-          <ul class="project-description">
-            <li>Teaching a cybersecurity course on red teaming, SOC, DFIR, and malware analysis, mainly to first- and second-year computer science students</li>
-          </ul>
-        </article>
-
-        <article class="project-item experience-item">
-          <div class="experience-header">
-            <h3>Teaching Assistant (TA)</h3>
-            <span class="experience-date">Sep 2026 – Present</span>
-          </div>
-          <p class="experience-org">Arab Academy for Science, Technology &amp; Maritime Transport, Smart Village, Egypt (Part-time, On-site)</p>
-          <ul class="project-description">
-            <li>Teaching the Computer Networks lab and tutorial sections, reinforcing lectures with practical work on IP addressing, subnetting, routing, and switching</li>
-          </ul>
-        </article>
-
-        <article class="project-item experience-item">
-          <div class="experience-header">
-            <h3>Information Technology Intern</h3>
-            <span class="experience-date">Sep 2026</span>
-          </div>
-          <p class="experience-org">Juhayna Food Industries, Giza, Egypt (Internship, On-site)</p>
-          <ul class="project-description">
-            <li>Worked on IT infrastructure and networking devices, gaining hands-on experience with SAP and ERP systems</li>
-          </ul>
-        </article>
-
-        <article class="project-item experience-item">
-          <div class="experience-header">
-            <h3>SecOps Intern</h3>
-            <span class="experience-date">Feb 2026 – Mar 2026</span>
-          </div>
-          <p class="experience-org">BARQ Systems, Cairo, Egypt (Internship, On-site)</p>
-          <ul class="project-description">
-            <li>Focused on SOC engineering, including log parsing, normalization, and enrichment with regex, and gained exposure to FortiSIEM, FortiSOAR, and FortiDeceptor</li>
-          </ul>
-        </article>
-
-        <article class="project-item experience-item">
-          <div class="experience-header">
-            <h3>SOC Analyst Intern</h3>
-            <span class="experience-date">Jul 2025 – Aug 2025</span>
-          </div>
-          <p class="experience-org">WE Innovate Bootcamp, Giza, Egypt (Internship, Hybrid)</p>
-          <ul class="project-description">
-            <li>Completed hands-on SOC training: AD setup, Bash scripting, NFS, Nginx, ModSecurity, Cisco simulations, and ELK SIEM operations</li>
-          </ul>
-        </article>
-
-        <article class="project-item experience-item">
-          <div class="experience-header">
-            <h3>Information Technology Intern</h3>
-            <span class="experience-date">Aug 2024 – Sep 2024</span>
-          </div>
-          <p class="experience-org">National Bank of Egypt (NBE), Cairo, Egypt (Internship, On-site)</p>
-          <ul class="project-description">
-            <li>Gained hands-on experience in IT operations, software testing, and troubleshooting</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section projects-section">
-      <h2>Projects</h2>
-      <div class="projects-list">
-        <article class="project-item">
-          <h3 style="text-align: center;">DroneSentinel: AI-Based Security Gap Monitoring System</h3>
-          <div class="project-images">
-            <img src="assets/dronesentinel.png" alt="DroneSentinel Project" onclick="openModal(this)" style="margin: 0 auto; display: block;"/>
-          </div>
-          <ul class="project-description">
-            <li>Graduation Project - Specialized AI-based drone detection system</li>
-            <li>Focused security gap monitoring (not general detection)</li>
-            <li>Three security gaps: Radar overhead blind spot, Perimeter chokepoints, Visual verification</li>
-            <li>Uses YOLOv26s and BoT-SORT for detection and tracking (97.8% mAP@50)</li>
-            <li>AES-256 encryption, secure authentication, audit trails</li>
-            <li>Real-time alerts, multi-channel notifications, performance analytics</li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/DroneSentinel" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-item">
-          <h3 style="text-align: center;">IoTCPS-AI-IDS: AI-Based Intrusion Detection System</h3>
-          <div class="project-images">
-            <img src="assets/iotcps_ai_ids.png" alt="IoT AI IDS System" onclick="openModal(this)" style="margin: 0 auto; display: block;"/>
-          </div>
-          <ul class="project-description">
-            <li>Deep learning-based Intrusion Detection System for IoT Cyber-Physical Systems</li>
-            <li>Achieves 99.6% accuracy detecting IoT network attacks</li>
-            <li>Detects Mirai botnet, DoS, MITM, and scanning attacks</li>
-            <li>Real-time detection with TensorFlow backend</li>
-            <li>Includes model serialization, preprocessing pipeline, and evaluation tools</li>
-            <li>Trained and evaluated on the IoTID20 dataset</li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/IoTCPS-AI-IDS" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-item">
-          <h3 style="text-align: center;">⭐ ExeRay – AI-Powered Malware Detection (Most starred and forked repository on my GitHub)</h3>
-          <div class="project-images">
-            <img src="assets/ExeRay_Image.png" alt="ExeRay AI-powered malware detection project" onclick="openModal(this)" style="margin: 0 auto; display: block;"/>
-          </div>
-          <ul class="project-description">
-            <li>Developed machine learning system to detect malicious .exe files</li>
-            <li>Analyzes static features (entropy, imports, metadata)</li>
-            <li>Combines Random Forest/XGBoost AI models with heuristic rules</li>
-            <li>Provides fast, accurate classification</li>
-            <li>Reduces reliance on signature-based detection</li>
-            <li>Presented the <strong>ExeRay scientific research paper at the 9th International Undergraduate Research Conference (IUGRC 2025), held at the Military Technical College (MTC), Cairo, Egypt.</strong></li>
-            <li>The full academic paper (PDF) is included in this repository (Click on Github icon) under the <strong>assets/ folder: ExeRay Paper.pdf</strong></li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/ExeRay" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-item">
-          <h3 style="text-align: center;">Metasploitable 2 Security Assessment – 46 Findings Report</h3>
-          <div class="project-images">
-            <img src="assets/metasploitable_report.jpg" alt="Metasploitable 2 security assessment report" onclick="openModal(this)" style="margin: 0 auto; display: block; width: 80%; max-width: 600px;"/>
-          </div>
-          <ul class="project-description">
-            <li>Comprehensive penetration testing report against Metasploitable 2 VM</li>
-            <li>Identified 46 security findings across network services and web applications</li>
-            <li>Covered Network Services (17), Web Applications (22), Privilege Escalation (4), Enumeration (3)</li>
-            <li>Tools used: Metasploit, Nmap, Nikto, SQLMap, manual exploitation</li>
-            <li>Team-based project simulating real-world healthcare IT infrastructure testing</li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/Metasploitable2_Pentest_46Findings" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-item">
-          <h3 style="text-align: center;">Conpot ICS Honeypot Analysis</h3>
-          <div class="project-images">
-            <img src="assets/conpot_ics.jpg" alt="Conpot ICS Honeypot" onclick="openModal(this)" style="margin: 0 auto; display: block;"/>
-          </div>
-          <ul class="project-description">
-            <li>Industrial Control Systems (ICS) honeypot deployment using Conpot</li>
-            <li>Simulates realistic industrial protocols (Modbus, S7Comm, BACnet, SNMP)</li>
-            <li>Captures attacker reconnaissance behavior and ICS-targeted threats</li>
-            <li>Analysis using Nmap, Wireshark, and traffic capture tools</li>
-            <li>Documented attacker interaction patterns and tool behaviors</li>
-            <li>Critical for infrastructure security in energy, water, and manufacturing</li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-item">
-          <h3 style="text-align: center;">SSH Honeypot for Intrusion Detection with AbuseIPDB</h3>
-          <div class="project-images">
-            <img src="assets/honeypot.png" alt="SSH honeypot with AbuseIPDB integration project" onclick="openModal(this)" style="margin: 0 auto; display: block;"/>
-          </div>
-          <ul class="project-description">
-            <li>Developed low-interaction SSH honeypot deployed on Azure using Terraform</li>
-            <li>Designed to log unauthorized access attempts and analyze attack patterns</li>
-            <li>Integrated AbuseIPDB with SSH honeypot tool Pshitt</li>
-            <li>Provides real-time IP reputation checks and automated reporting</li>
-            <li>Detailed logging of attack sources, credentials, and metadata</li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/SSH_Honeypot_Project_Pshitt" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        <article class="project-item">
-          <h3 style="text-align: center;">Sliver C2 & Botnet Lab: Cloud-Based Red Teaming</h3>
-          <div class="project-images">
-            <img src="assets/c2lab.png" alt="Sliver C2 and botnet cloud lab project" onclick="openModal(this)" style="margin: 0 auto; display: block;"/>
-          </div>
-          <ul class="project-description">
-            <li>Built cloud-based red teaming practice lab using Azure and Terraform</li>
-            <li>Experimented with infrastructure as code (IaC) and automated deployments</li>
-            <li>Lab consists of C2 machine and botnet of two compromised VMs</li>
-            <li>Utilized Sliver framework for command and control</li>
-            <li>Analyzed traffic using Wireshark for C2 communications insight</li>
-            <li>Gained hands-on experience in post-exploitation and lateral movement</li>
-          </ul>
-          <div class="github-icon-container">
-            <a href="https://github.com/MohamedMostafa010/C2Lab" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
-              <i class="fab fa-github github-icon"></i>
-            </a>
-          </div>
-        </article>
-
-        </div>
-    </section>
-
-    <section id="certificates" class="section certificates-section">
-      <h2>Certification</h2>
-      <div class="certificates-list">
-        <figure>
-          <img src="assets/eCIR.jpg" alt="eCIR Certified Incident Responder certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption><a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2" target="_blank" rel="noopener noreferrer">eCIR – Certified Incident Responder</a></figcaption>
-        </figure>
-      </div>
-
-      <h2 style="margin-top: 2rem;">Training &amp; Achievements</h2>
-      <div class="certificates-list">
-        <figure>
-          <img src="assets/AMIT_Certificate.png" alt="AMIT SOC Diploma certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>AMIT SOC Diploma</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/CompTIA_CySA.jpg" alt="CySA+ course certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>CompTIA CySA+ – Course Completion</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/LinuxPlus.png" alt="Linux+ course certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>CompTIA Linux+ – Course Completion</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/SecurityPlus.jpg" alt="Security+ course certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>CompTIA Security+ – Course Completion</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/eJPTv1.jpg" alt="eJPTv1 course certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>eJPTv1 – Course Completion</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/FortiGate_Operator.png" alt="FortiGate 7.6 Operator course certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>FortiGate 7.6 Operator – Course Completion</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/IUGRC_Certificate.jpeg" alt="IUGRC 2025 certificate of participation" loading="lazy" onclick="openModal(this)" />
-          <figcaption>IUGRC 2025 – Research Paper Participation</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/THM-EUXMVPFKXK.jpg" alt="TryHackMe SOC Level 1 certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>TryHackMe SOC Level 1</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/THM-PHVFBGXTOH.png" alt="TryHackMe SOC Level 2 certificate" loading="lazy" onclick="openModal(this)" />
-          <figcaption>TryHackMe SOC Level 2</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <h2>Contact Me</h2>
-      <div class="contact-info">
-        <div class="contact-item">
-          <i class="fas fa-envelope"></i>
-          <a href="mailto:mohamedmostafa10110@gmail.com">mohamedmostafa10110@gmail.com</a>
-        </div>
-        <div class="contact-item">
-          <i class="fas fa-phone-alt"></i>
-          <a href="tel:+201097936088">+20 109 793 6088</a>
-        </div>
-      </div>
-      <form class="contact-form" action="mailto:mohamedmostafa10110@gmail.com" method="POST" enctype="text/plain">
-        <input type="text" name="name" placeholder="Your Name" required />
-        <input type="email" name="email" placeholder="Your Email" required />
-        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit">Send Message</button>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <p>© 2026 Mohamed Mostafa Ali. All rights reserved.</p>
-  </footer>
-
-  <!-- Image Modal -->
-  <div id="imageModal" class="modal">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <img class="modal-content" id="modalImage" alt="Enlarged preview">
+<main class="wrap">
+  <div class="intro">
+    <div>
+      <h1>It started with being the family IT person.</h1>
+      <p>Curiosity about how websites worked came first. Soon I was the one everyone called when something broke, and figuring it out was the fun part.</p>
+      <p>I'm now an eCIR-certified cybersecurity graduate in Egypt. Below are three things I built or ran, including <span class="hl">where each one fell short</span>.</p>
+    </div>
+    <img src="assets/CV_image_2.jpeg" alt="Mohamed Mostafa Ali at his graduation ceremony">
   </div>
 
-  <!-- Theme Toggle Button -->
-  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode" title="Toggle dark mode">
-    <i class="fas fa-moon"></i>
-  </button>
-
-  <style>
-    /* Reset */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    /* Fonts & Colors */
-    body {
-      background-color: #fff;
-      color: #222;
-      font-family: 'Open Sans', sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      min-height: 100vh;
-      transition: background-color 0.3s ease, color 0.3s ease;
-    }
-
-    /* Headings use Merriweather for classic serif */
-    h1, h2, h3 {
-      font-family: 'Merriweather', serif;
-      color: #111;
-      font-weight: 700;
-    }
-
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 0.5rem;
-      text-align: center;
-      letter-spacing: 0.03em;
-    }
-
-    h2 {
-      font-size: 2rem;
-      margin-bottom: 1rem;
-      border-bottom: 2px solid #ccc;
-      padding-bottom: 0.3rem;
-    }
-
-    h3 {
-      font-size: 1.3rem;
-      margin-bottom: 0.5rem;
-      color: #333;
-    }
-
-    /* Links */
-    a {
-      color: #004080;
-      text-decoration: none;
-      transition: color 0.25s ease;
-    }
-    a:hover,
-    a:focus {
-      color: #0073e6;
-      text-decoration: underline;
-    }
-
-    .common-links a img[alt="TryHackMe"] {
-      filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(186deg) brightness(94%) contrast(86%); /* Base blue (#004080) */
-    }
-    .common-links a img[alt="TryHackMe"]:hover,
-    .common-links a img[alt="TryHackMe"]:focus {
-      filter: invert(42%) sepia(93%) saturate(1352%) hue-rotate(185deg) brightness(101%) contrast(101%); /* Refined hover to match #0073e6 */
-    }
-    body.dark-mode .common-links a img[alt="TryHackMe"] {
-      filter: invert(60%) sepia(70%) saturate(2000%) hue-rotate(180deg) brightness(95%) contrast(90%); /* Dark mode base */
-    }
-    body.dark-mode .common-links a img[alt="TryHackMe"]:hover,
-    body.dark-mode .common-links a img[alt="TryHackMe"]:focus {
-      filter: invert(50%) sepia(80%) saturate(1800%) hue-rotate(185deg) brightness(100%) contrast(100%); /* Refined dark mode hover */
-    }
-
-    /* Header & Navbar */
-    header {
-      background-color: #f8f8f8;
-      padding: 1rem 0;
-      border-bottom: 1px solid #ddd;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      transition: background-color 0.3s ease, border-color 0.3s ease;
-    }
-
-    .navbar {
-      max-width: 900px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      font-weight: 600;
-      font-size: 1.1rem;
-      color: #004080;
-    }
-
-    .nav-links {
-      list-style: none;
-      display: flex;
-      gap: 1rem;
-      padding: 0 1rem;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .nav-links li a {
-      padding: 0.5rem 0.8rem;
-      border-bottom: 2px solid transparent;
-      transition: border-color 0.3s ease;
-      white-space: nowrap;
-    }
-
-    .nav-links li a:hover,
-    .nav-links li a:focus {
-      border-bottom-color: #0073e6;
-    }
-
-    /* Main container */
-    main {
-      max-width: 900px;
-      margin: 3rem auto 4rem;
-      padding: 0 1rem;
-    }
-
-    /* About Section */
-    .about-section {
-      margin-bottom: 3rem;
-      text-align: center;
-    }
-
-    .about-section > h1 {
-      color: #222;
-    }
-
-    .about-content {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 1.5rem;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-
-    .profile-photo {
-      width: 200px;
-      height: 200px;
-      border-radius: 8px;
-      object-fit: cover;
-      border: 1px solid #ccc;
-      box-shadow: 0 0 10px rgba(0,0,0,0.05);
-      flex-shrink: 0;
-      margin-top: -0.5rem; /* reduce gap with name */
-      cursor: pointer;
-      transition: transform 0.3s ease;
-    }
-
-    .profile-photo:hover {
-      transform: scale(1.03);
-    }
-
-    .about-list {
-      font-size: 1.15rem;
-      color: #333;
-      line-height: 1.6;
-      list-style-type: disc;
-      padding-left: 1.3rem;
-      text-align: left;
-      max-width: 600px;
-    }
-
-    /* Common Links Section */
-    .common-links-section {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-
-    .common-links {
-      display: flex;
-      justify-content: center;
-      gap: 2.5rem;
-    }
-    .common-links a {
-      position: relative; /* Needed for positioning the ::after */
-      font-size: 2.4rem;
-      color: #004080;
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-
-    .common-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -8px; /* <--- distance under the icon; increase for more space */
-      width: 100%;
-      height: 2px;
-      background-color: #0073e6;
-      transform: scaleX(0);
-      transition: transform 0.3s ease;
-      transform-origin: center;
-    }
-
-    .common-links a:hover::after,
-    .common-links a:focus::after {
-      transform: scaleX(1);
-    }
-
-    .common-links a i {
-      pointer-events: none;
-    }
-
-    /* Projects */
-    .projects-list {
-      display: flex;
-      flex-direction: column;
-      gap: 2.5rem;
-      margin-bottom: 3rem;
-    }
-
-    .project-item {
-      border: 1px solid #ddd;
-      padding: 1.5rem 2rem;
-      border-radius: 8px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.05);
-      transition: background-color 0.3s ease, border-color 0.3s ease;
-    }
-
-    .project-images {
-      display: flex;
-      gap: 1rem;
-      margin-bottom: 1rem;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .project-images img {
-      max-width: 100%;
-      border-radius: 6px;
-      object-fit: contain;
-      border: 1px solid #ccc;
-      box-shadow: 0 0 6px rgba(0,0,0,0.04);
-      cursor: pointer;
-      transition: transform 0.3s ease;
-    }
-
-    .project-images img:hover {
-      transform: scale(1.02);
-    }
-
-    .project-description {
-      list-style-type: disc;
-      padding-left: 1.5rem;
-      margin: 1rem 0;
-    }
-    
-    .project-description li {
-      margin-bottom: 0.5rem;
-    }
-
-    /* Certificates */
-    .certificates-section {
-      margin-bottom: 3rem;
-    }
-
-    .certificates-list {
-      display: flex;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-      justify-content: flex-start;
-    }
-
-    .certificates-list img {
-      width: 240px;
-      height: 140px;
-      object-fit: contain;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      box-shadow: 0 0 8px rgba(0,0,0,0.04);
-      cursor: pointer;
-      transition: transform 0.3s ease;
-    }
-
-    .certificates-list img:hover {
-      transform: scale(1.05);
-    }
-
-    /* Contact */
-    .contact-section {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-
-    .contact-info {
-      display: flex;
-      justify-content: center;
-      gap: 4rem;
-      margin-bottom: 2rem;
-      flex-wrap: wrap;
-    }
-
-    .contact-item {
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      font-size: 1.25rem;
-      color: #222;
-      font-weight: 600;
-    }
-
-    .contact-item i {
-      font-size: 1.5rem;
-      color: #555;
-      min-width: 28px;
-      text-align: center;
-    }
-
-    /* Contact form */
-    .contact-form {
-      max-width: 480px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      text-align: left;
-    }
-
-    .contact-form input,
-    .contact-form textarea {
-      background-color: #fafafa;
-      border: 1.5px solid #bbb;
-      border-radius: 6px;
-      font-size: 1rem;
-      padding: 0.65rem 0.9rem;
-      color: #222;
-      transition: border-color 0.3s ease;
-      resize: vertical;
-    }
-
-    .contact-form input:focus,
-    .contact-form textarea:focus {
-      border-color: #0073e6;
-      outline: none;
-    }
-
-    .contact-form button {
-      background-color: #004080;
-      color: #fff;
-      font-weight: 700;
-      padding: 0.8rem 1.2rem;
-      border: none;
-      border-radius: 6px;
-      font-size: 1.15rem;
-      cursor: pointer;
-      transition: background-color 0.3s ease;
-    }
-
-    .contact-form button:hover,
-    .contact-form button:focus {
-      background-color: #0073e6;
-    }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 1.5rem 0;
-      border-top: 1px solid #ddd;
-      font-size: 0.9rem;
-      color: #666;
-      transition: border-color 0.3s ease, color 0.3s ease;
-    }
-
-    /* About Section Styling */
-    .about-header {
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-
-    .subtitle {
-      font-size: 1.2rem;
-      color: #004080;
-      font-weight: 600;
-      margin-top: 0.5rem;
-      font-family: 'Open Sans', sans-serif;
-    }
-
-    .profile-container {
-      display: flex;
-      align-items: flex-start;
-      gap: 2rem;
-      margin-bottom: 2rem;
-      flex-wrap: wrap;
-    }
-
-    .quick-facts {
-      flex: 1;
-      min-width: 300px;
-      background: #f8f9fa;
-      padding: 1.5rem;
-      border-radius: 8px;
-      border-left: 4px solid #004080;
-    }
-
-    .fact-item {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1rem;
-      padding: 0.5rem 0;
-      border-bottom: 1px solid #eee;
-    }
-
-    .fact-item:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-    }
-
-    .fact-item i {
-      color: #004080;
-      font-size: 1.2rem;
-      min-width: 24px;
-      text-align: center;
-    }
-
-    .professional-summary {
-      background: white;
-      padding: 2rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
-      margin-bottom: 2rem;
-      border: 1px solid #e9ecef;
-    }
-
-    .professional-summary h2 {
-      color: #004080;
-      border-bottom: 2px solid #004080;
-      padding-bottom: 0.5rem;
-      margin-bottom: 1.5rem;
-      font-size: 1.8rem;
-    }
-
-    /* FIXED: Expertise Grid - Now centers Experience box */
-    .expertise-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr); /* Force 2 columns */
-      gap: 1.5rem;
-      margin: 2rem 0;
-    }
-
-    /* Target the 3rd item (Experience) to span across and center */
-    .expertise-category:nth-child(3) {
-      grid-column: 1 / -1; /* Make it span all columns */
-      max-width: 500px; /* Limit width for better centering */
-      margin: 0 auto; /* Center the box horizontally */
-      justify-self: center; /* Center within the grid cell */
-    }
-
-    .expertise-category {
-      background: #004080; /* Changed to blue background */
-      padding: 1.5rem;
-      border-radius: 6px;
-      border-top: 3px solid #0073e6; /* Cyan border */
-      transition: transform 0.3s ease;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      color: white; /* White text for entire card */
-    }
-
-    .expertise-category:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 5px 15px rgba(0, 115, 230, 0.3);
-      background: #0073e6; /* Lighter blue on hover */
-    }
-
-    .expertise-category h3 {
-      color: #00bcd4; /* Cyan color for titles */
-      font-size: 1.1rem;
-      margin-bottom: 0.8rem;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-      text-align: center;
-      gap: 0.5rem;
-    }
-
-    .expertise-category h3 i {
-      font-size: 1rem;
-      color: #00bcd4; /* Cyan icons */
-    }
-
-    .skills-list {
-      font-size: 0.95rem;
-      text-align: center !important;
-      width: 100%;
-      line-height: 1.5;
-      color: white !important; /* White text for skills */
-      margin: 0;
-      padding: 0;
-    }
-
-    /* NEW: Centered text class */
-    .centered-text {
-      text-align: center !important;
-    }
-
-    /* REDUCED SPACE: Decreased margin-top from 1.5rem to 0.5rem */
-    .closing-statement {
-      font-style: italic;
-      color: #555;
-      text-align: center;
-      padding: 1rem;
-      border-top: 1px solid #eee;
-      margin-top: 0.5rem; /* REDUCED from 1.5rem to 0.5rem */
-    }
-
-    /* REDUCED SPACE: Decreased margin-top from 2rem to 0.5rem */
-    .cv-download {
-      display: flex;
-      justify-content: center;
-      margin-top: 0.5rem; /* REDUCED from 2rem to 0.5rem */
-    }
-
-    .cv-download a {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.8rem;
-      padding: 0.9rem 2rem;
-      background-color: #004080;
-      color: white;
-      border-radius: 6px;
-      font-weight: 600;
-      transition: all 0.3s ease;
-      text-decoration: none;
-    }
-
-    .cv-download a:hover {
-      background-color: #0073e6;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(0, 115, 230, 0.3);
-      color: white;
-    }
-
-    .cv-download a i {
-      font-size: 1.1rem;
-    }
-
-    /* Dark mode adjustments */
-    body.dark-mode .quick-facts {
-      background-color: #1e1e1e;
-      border-left-color: #64b5f6;
-    }
-
-    body.dark-mode .fact-item i {
-      color: #64b5f6;
-    }
-
-    body.dark-mode .professional-summary {
-      background-color: #1e1e1e;
-      border-color: #333;
-    }
-
-    body.dark-mode .expertise-category {
-      background-color: #004080; /* Keep blue in dark mode */
-      border-top-color: #00bcd4; /* Cyan border */
-    }
-
-    body.dark-mode .expertise-category:hover {
-      background-color: #0073e6; /* Lighter blue on hover */
-    }
-
-    body.dark-mode .expertise-category h3 {
-      color: #00bcd4; /* Cyan in dark mode */
-    }
-
-    body.dark-mode .expertise-category h3 i {
-      color: #00bcd4; /* Cyan icons */
-    }
-
-    body.dark-mode .skills-list {
-      color: white !important; /* Keep white text */
-    }
-
-    body.dark-mode .closing-statement {
-      color: #ccc;
-      border-top-color: #444;
-    }
-
-    /* Responsive adjustments */
-    @media (max-width: 768px) {
-      h1 {
-        font-size: 2.2rem;
-      }
-      
-      h2 {
-        font-size: 1.8rem;
-      }
-      
-      .nav-links {
-        gap: 0.5rem;
-        padding: 0 0.5rem;
-      }
-      
-      .nav-links li a {
-        padding: 0.5rem;
-        font-size: 0.95rem;
-      }
-      
-      .about-content {
-        flex-direction: column;
-      }
-      
-      .projects-list {
-        gap: 1.5rem;
-      }
-      
-      .project-item {
-        padding: 1.2rem;
-      }
-      
-      .project-images img {
-        width: 100%;
-      }
-      
-      .profile-container {
-        flex-direction: column;
-        align-items: center;
-      }
-      
-      .quick-facts {
-        width: 100%;
-      }
-      
-      /* FIXED: Stack all items vertically on mobile */
-      .expertise-grid {
-        grid-template-columns: 1fr;
-      }
-      
-      .expertise-category:nth-child(3) {
-        grid-column: 1; /* Reset to single column on mobile */
-        max-width: 100%;
-      }
-      
-      .cv-download a {
-        width: 100%;
-        max-width: 300px;
-        justify-content: center;
-      }
-      
-      .certificates-list {
-        justify-content: center;
-      }
-      
-      .certificates-list img {
-        width: 200px;
-        height: 120px;
-      }
-      
-      .contact-info {
-        flex-direction: column;
-        gap: 1rem;
-      }
-      
-      .common-links {
-        gap: 1.5rem;
-      }
-      
-      .common-links a {
-        font-size: 2rem;
-      }
-      
-      /* Larger touch targets for mobile */
-      .github-icon {
-        font-size: 2.5rem;
-        padding: 1rem;
-      }
-    }
-    
-    @media (max-width: 480px) {
-      h1 {
-        font-size: 1.8rem;
-      }
-      
-      h2 {
-        font-size: 1.5rem;
-      }
-      
-      .nav-links {
-        gap: 0.3rem;
-      }
-      
-      .nav-links li a {
-        padding: 0.4rem 0.5rem;
-        font-size: 0.85rem;
-      }
-      
-      .profile-photo {
-        width: 160px;
-        height: 160px;
-      }
-      
-      .about-list {
-        font-size: 1rem;
-        padding-left: 1rem;
-      }
-      
-      .project-item {
-        padding: 1rem;
-      }
-      
-      .certificates-list img {
-        width: 150px;
-        height: 90px;
-      }
-    }
-
-    /* ===== Additions: Experience section ===== */
-    .experience-section {
-      margin-bottom: 3rem;
-    }
-
-    .experience-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-
-    .experience-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.3rem 1rem;
-    }
-
-    .experience-header h3 {
-      margin-bottom: 0;
-    }
-
-    .experience-date {
-      font-weight: 600;
-      font-size: 0.95rem;
-      color: #004080;
-      white-space: nowrap;
-    }
-
-    .experience-org {
-      margin-top: 0.25rem;
-      font-style: italic;
-      color: #555;
-    }
-
-    body.dark-mode .experience-date {
-      color: #64b5f6;
-    }
-
-    body.dark-mode .experience-org {
-      color: #aaa;
-    }
-
-    /* ===== Additions: certificate captions ===== */
-    .certificates-list figure {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.4rem;
-      max-width: 240px;
-    }
-
-    .certificates-list figcaption {
-      font-size: 0.85rem;
-      line-height: 1.3;
-      text-align: center;
-      color: #555;
-    }
-
-    body.dark-mode .certificates-list figcaption {
-      color: #aaa;
-    }
-
-    @media (max-width: 768px) {
-      .certificates-list figure {
-        max-width: 200px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .certificates-list figure {
-        max-width: 150px;
-      }
-
-      .certificates-list figcaption {
-        font-size: 0.75rem;
-      }
-
-      /* Stops the long email address from causing horizontal scroll on small phones */
-      .contact-item {
-        font-size: 1.05rem;
-        flex-wrap: wrap;
-        justify-content: center;
-        overflow-wrap: anywhere;
-      }
-    }
-  </style>
-
-  <script>
-    // Image modal functionality
-    function openModal(img) {
-      const modal = document.getElementById('imageModal');
-      const modalImg = document.getElementById('modalImage');
-      modal.style.display = "block";
-      modalImg.src = img.src;
-      document.body.style.overflow = "hidden"; // Prevent scrolling when modal is open
-    }
-
-    function closeModal() {
-      const modal = document.getElementById('imageModal');
-      modal.style.display = "none";
-      document.body.style.overflow = "auto"; // Re-enable scrolling
-    }
-
-    // Close modal when clicking outside the image
-    window.onclick = function(event) {
-      const modal = document.getElementById('imageModal');
-      if (event.target == modal) {
-        closeModal();
-      }
-    }
-
-    // Theme toggle functionality
-    function toggleTheme() {
-      const body = document.body;
-      const themeToggle = document.querySelector('.theme-toggle i');
-      
-      body.classList.toggle('dark-mode');
-      
-      if (body.classList.contains('dark-mode')) {
-        themeToggle.classList.remove('fa-moon');
-        themeToggle.classList.add('fa-sun');
-        // Set dark mode colors
-        document.querySelectorAll('.about-list, .about-list li').forEach(el => {
-          el.style.color = '#e0e0e0';
-        });
-      } else {
-        themeToggle.classList.remove('fa-sun');
-        themeToggle.classList.add('fa-moon');
-        // Set light mode colors
-        document.querySelectorAll('.about-list, .about-list li').forEach(el => {
-          el.style.color = '#333';
-        });
-      }
-      
-      // Save preference to localStorage
-      const isDarkMode = body.classList.contains('dark-mode');
-      localStorage.setItem('darkMode', isDarkMode);
-    }
-
-    // Check for saved theme preference
-    document.addEventListener('DOMContentLoaded', function() {
-      const savedDarkMode = localStorage.getItem('darkMode') === 'true';
-      const body = document.body;
-      const themeToggle = document.querySelector('.theme-toggle i');
-      
-      if (savedDarkMode) {
-        body.classList.add('dark-mode');
-        themeToggle.classList.remove('fa-moon');
-        themeToggle.classList.add('fa-sun');
-        document.querySelectorAll('.about-list, .about-list li').forEach(el => {
-          el.style.color = '#e0e0e0';
-        });
-      } else {
-        document.querySelectorAll('.about-list, .about-list li').forEach(el => {
-          el.style.color = '#333';
-        });
-      }
-    });
-
-    // Close the image modal with the Escape key
-    document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') {
-        closeModal();
-      }
-    });
-
-    // Contact form: build a mailto link so the message body is filled in reliably
-    document.addEventListener('DOMContentLoaded', function() {
-      const form = document.querySelector('.contact-form');
-      if (!form) return;
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const data = new FormData(form);
-        const name = String(data.get('name') || '').trim();
-        const email = String(data.get('email') || '').trim();
-        const message = String(data.get('message') || '').trim();
-        const subject = 'Portfolio message from ' + name;
-        const body = message + '\n\n---\nFrom: ' + name + ' <' + email + '>';
-        window.location.href = 'mailto:mohamedmostafa10110@gmail.com?subject=' +
-          encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      });
-    });
-  </script>
+  <div id="cases">
+
+    <article class="case">
+      <h2>The drone that radar doesn't see</h2>
+      <p>DroneSentinel, my graduation project (Nov 2025 to Jun 2026)</p>
+      <div class="row">
+        <div class="field">The question</div>
+        <div><p>Radar, RF and acoustic systems have blind spots, especially for small drones that are low, close or directly overhead. Can ordinary cameras cover them?</p></div>
+      </div>
+      <div class="row">
+        <div class="field">The setup</div>
+        <div><p>A YOLOv26s model fine-tuned on 114,396 images, BoT-SORT tracking, and a web platform in FastAPI and React, fed by a USB webcam or an IP camera.</p></div>
+      </div>
+      <div class="row">
+        <div class="field">The evidence</div>
+        <div>
+          <p>97.8% mAP@50, with 96.9% precision and 95.7% recall. In the night demo, one drone keeps the same track ID after disappearing behind leaves.</p>
+          <figure>
+            <img src="https://raw.githubusercontent.com/MohamedMostafa010/DroneSentinel/main/assets/concept/sim_radar_blindspots.png" alt="Diagram of cameras mounted above and below a radar, covering its blind spots" loading="lazy">
+            <figcaption>Where the cameras sit relative to the radar.</figcaption>
+          </figure>
+          <p><a href="https://raw.githubusercontent.com/MohamedMostafa010/DroneSentinel/main/assets/demos/tracking_proof.gif">Watch the tracking demo (28 MB)</a></p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">The response</div>
+        <div><p>Email and voice alerts with a cooldown, and exportable session reports. It detects and alerts only, because jamming or taking over a drone needs special licences.</p></div>
+      </div>
+      <div class="row broke">
+        <div class="field">Where it fell short</div>
+        <div>
+          <p>In evaluation it caught 17,923 drones, <span class="hl">missed 473 and raised 1,059 false alarms</span>.</p>
+          <div class="yours">Your words: what broke or surprised you while building it?</div>
+        </div>
+      </div>
+      <p class="links"><a href="https://github.com/MohamedMostafa010/DroneSentinel">Code on GitHub</a></p>
+    </article>
+
+    <article class="case">
+      <h2>Judging a program without running it</h2>
+      <p>ExeRay, a Windows malware classifier and my most starred repository</p>
+      <div class="row">
+        <div class="field">The question</div>
+        <div><p>Can a Windows executable be called malicious or benign from the file alone?</p></div>
+      </div>
+      <div class="row">
+        <div class="field">The setup</div>
+        <div><p>Static features such as entropy, imports and metadata go into XGBoost and Random Forest models, combined with heuristic rules.</p></div>
+      </div>
+      <div class="row">
+        <div class="field">The evidence</div>
+        <div>
+          <figure>
+            <img src="assets/ExeRay_Image.png" alt="ExeRay illustration of executables being examined" loading="lazy">
+          </figure>
+          <p>I presented the research at the 9th International Undergraduate Research Conference, Military Technical College, Cairo, in July 2025.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">The response</div>
+        <div><p>A verdict with a probability, a confidence level, and the features that made the file look suspicious.</p></div>
+      </div>
+      <div class="row broke">
+        <div class="field">Where it fell short</div>
+        <div>
+          <p>It passed a malicious sample as benign.</p>
+<pre>File: 1.exe
+Prediction: BENIGN
+Malware Probability: 1.56%
+Decision Threshold: 35.93%</pre>
+          <p>Lowering the threshold is not an easy fix: <span class="hl">it would have to drop below 1.56%</span> to catch this file.</p>
+          <div class="yours">Your words: why do you think it slipped through, and what did you learn?</div>
+        </div>
+      </div>
+      <p class="links"><a href="https://github.com/MohamedMostafa010/ExeRay">Code and paper on GitHub</a></p>
+    </article>
+
+    <article class="case">
+      <h2>What a scanner sees in a fake factory</h2>
+      <p>ICS honeypot lab with Conpot (Dec 2025)</p>
+      <div class="row">
+        <div class="field">The question</div>
+        <div><p>What does reconnaissance against an industrial controller look like, from both sides?</p></div>
+      </div>
+      <div class="row">
+        <div class="field">The setup</div>
+        <div><p>Conpot's default template, imitating a basic controller with Modbus, S7Comm, BACnet, SNMP and other services. Traffic captured in Wireshark.</p></div>
+      </div>
+      <div class="row">
+        <div class="field">The evidence</div>
+        <div>
+          <p>The scans were run inside the lab, so this shows what reconnaissance looks like, not real attacker traffic. Conpot logged repeated Modbus and S7 connections and malformed handshakes.</p>
+          <figure>
+            <img src="https://raw.githubusercontent.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab/main/images/nmap_scanning.png" alt="Nmap output showing ports 5020 and 10201 open on localhost" loading="lazy">
+            <figcaption>The scanner's view. This was a TCP scan, so the UDP services (SNMP and BACnet) show as closed.</figcaption>
+          </figure>
+          <figure>
+            <img src="https://raw.githubusercontent.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab/main/images/after_scanning0.png" alt="Conpot log of new Modbus and S7 connections during the scan" loading="lazy">
+            <figcaption>The honeypot's view of the same minutes.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">The response</div>
+        <div><p>Documented the probe patterns and saved the packet capture. A next step would be sending these logs to a SIEM for alerting.</p></div>
+      </div>
+      <div class="row broke">
+        <div class="field">Where it fell short</div>
+        <div>
+          <p>Nmap named the two open ports <span class="hl">zenginkyo-1 and rsms</span>, not Modbus and S7Comm. The question marks mean it could not identify the service and guessed from the port number, since this template uses 5020 and 10201 instead of the standard 502 and 102.</p>
+          <div class="yours">Your words: what broke or surprised you in this lab?</div>
+        </div>
+      </div>
+      <p class="links"><a href="https://github.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab">Code and capture on GitHub</a></p>
+    </article>
+  </div>
+
+  <section class="plain">
+    <h2>Smaller files</h2>
+    <ul class="list">
+      <li><a href="https://github.com/MohamedMostafa010/Metasploitable2_Pentest_46Findings">46 findings on Metasploitable 2</a><p>A team penetration test I led, with remediation guidance.</p></li>
+      <li><a href="https://github.com/MohamedMostafa010/IoTCPS-AI-IDS">IoTCPS-AI-IDS</a><p>A neural network that separates attacks from normal IoT traffic.</p></li>
+      <li><a href="https://github.com/MohamedMostafa010/SSH_Honeypot_Project_Pshitt">SSH honeypot on Azure</a><p>Self-initiated. Reports attacker IPs to AbuseIPDB.</p></li>
+      <li><a href="https://github.com/MohamedMostafa010/C2Lab">C2Lab</a><p>Self-initiated. A Sliver C2 server and two bots on Azure, with traffic captured for detection.</p></li>
+    </ul>
+  </section>
+
+  <section class="plain" id="writing">
+    <h2>Writing</h2>
+    <ul class="list">
+      <li><a href="https://meetcyber.net/malware-analysis-report-static-and-dynamic-analysis-of-an-emotet-trickbot-sample-7534065e0d83">Static and dynamic analysis of an Emotet/Trickbot sample</a><p>Packed sections, a copy dropped into AppData, and contact with known malicious IPs.</p></li>
+      <li><a href="https://meetcyber.net/detection-engineering-lab-kql-and-eql-powered-windows-security-rules-with-elk-b6563e229932">Detection engineering lab: Windows rules in ELK with KQL and EQL</a><p>Account changes, privilege escalation, credential access and brute force, each rule confirmed firing in testing.</p></li>
+      <li><a href="https://meetcyber.net/building-an-automated-threat-intelligence-workflow-with-n8n-virustotal-and-gemini-ai-4e1094c1bfee">Automated threat intelligence with n8n, VirusTotal and Gemini</a><p>Alert IPs checked and written up by email, and where the model falls short.</p></li>
+      <li><a href="https://meetcyber.net/buffer-overflow-attack-lab-a-hands-on-journey-through-software-security-1403d055267c">Buffer overflow attack lab</a><p>Shellcode and reverse shells, then what ASLR and StackGuard change.</p></li>
+    </ul>
+    <div class="two">
+      <div>
+        <h3>Teaching</h3>
+        <p>I teach Computer Networks labs and tutorials at AAST, and co-lead a six-session cybersecurity course for first and second year students at Quantum AI, a university tech club.</p>
+      </div>
+      <div>
+        <h3>Publishing</h3>
+        <p>I run <a href="https://meetcyber.net">meetcyber.net</a>, a cybersecurity content platform, and write on <a href="https://medium.com/@mohamedmostafa10110">Medium</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2>Proof of study</h2>
+    <p>Also in the top 1% on <a href="https://tryhackme.com/p/mohamedmostafa11">TryHackMe</a>.</p>
+    <div class="certs">
+      <figure>
+        <a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2"><img src="assets/eCIR.jpg" alt="eCIR certificate from INE Security" loading="lazy"></a>
+        <figcaption>eCIR, Certified Incident Responder. Select to verify.</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/THM-EUXMVPFKXK.jpg"><img src="assets/THM-EUXMVPFKXK.jpg" alt="TryHackMe SOC Level 1 certificate of completion" loading="lazy"></a>
+        <figcaption>TryHackMe SOC Level 1 path, Sep 2025</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/THM-PHVFBGXTOH.png"><img src="assets/THM-PHVFBGXTOH.png" alt="TryHackMe SOC Level 2 certificate of completion" loading="lazy"></a>
+        <figcaption>TryHackMe SOC Level 2 path, Oct 2025</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Looking for a SOC analyst?</h2>
+    <p class="links">
+      <a href="mailto:mohamedmostafa10110@gmail.com">mohamedmostafa10110@gmail.com</a>
+      <a href="https://linkedin.com/in/mohamedmostafaali">LinkedIn</a>
+      <a href="https://github.com/MohamedMostafa010">GitHub</a>
+    </p>
+    <a class="button" href="assets/Mohamed_Mostafa_Ali_Cybersecurity_Resume.pdf">Download resume</a>
+  </div>
+</footer>
+
+<script>
+  const root = document.documentElement, btn = document.getElementById('theme');
+  function setTheme(t){ root.dataset.theme = t; btn.textContent = t === 'dark' ? 'Light mode' : 'Dark mode'; }
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  setTheme(saved === 'dark' ? 'dark' : 'light');
+  btn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+</script>
 </body>
 </html>
