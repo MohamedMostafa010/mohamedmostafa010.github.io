@@ -19,6 +19,7 @@
 <link rel="manifest" href="assets/site.webmanifest">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/space-grotesk@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 <style>
   :root{
     --desk:#f3f6fb; --grid:#e2e9f6; --sheet:#ffffff; --ink:#0c1d4f; --soft:#4f5d80;
@@ -99,6 +100,15 @@
     .row{grid-template-columns:1fr;gap:.5rem}
     .two,.certs{grid-template-columns:1fr}
   }
+  .fab{margin-right:.45em;font-size:1.25em;vertical-align:-.08em}
+  .thm{display:inline-block;width:1.4em;height:1.4em;margin-right:.45em;vertical-align:-.3em}
+  .more{margin-bottom:1.25rem;max-width:40rem;margin-top:.75rem}
+  main a.button{background:var(--blue);color:#fff;margin-top:0}
+  main a.button:hover{background:#0c1d4f}
+  .posts li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:1.25rem;align-items:center}
+  .posts img{width:100%;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--rule);background:var(--sheet)}
+  .after{margin-top:1.25rem}
+  @media (max-width:560px){.posts li{grid-template-columns:1fr;gap:.6rem}}
 </style>
 </head>
 <body>
@@ -158,7 +168,7 @@
           <div class="yours">Your words: what broke or surprised you while building it?</div>
         </div>
       </div>
-      <p class="links"><a href="https://github.com/MohamedMostafa010/DroneSentinel">Code on GitHub</a></p>
+      <p class="links"><a href="https://github.com/MohamedMostafa010/DroneSentinel"><i class="fab fa-github" aria-hidden="true"></i>Code on GitHub</a></p>
     </article>
 
     <article class="case">
@@ -197,7 +207,7 @@ Decision Threshold: 35.93%</pre>
           <div class="yours">Your words: why do you think it slipped through, and what did you learn?</div>
         </div>
       </div>
-      <p class="links"><a href="https://github.com/MohamedMostafa010/ExeRay">Code and paper on GitHub</a></p>
+      <p class="links"><a href="https://github.com/MohamedMostafa010/ExeRay"><i class="fab fa-github" aria-hidden="true"></i>Code and research paper on GitHub</a></p>
     </article>
 
     <article class="case">
@@ -236,28 +246,37 @@ Decision Threshold: 35.93%</pre>
           <div class="yours">Your words: what broke or surprised you in this lab?</div>
         </div>
       </div>
-      <p class="links"><a href="https://github.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab">Code and capture on GitHub</a></p>
+      <p class="links"><a href="https://github.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab"><i class="fab fa-github" aria-hidden="true"></i>Code and capture on GitHub</a></p>
     </article>
   </div>
 
   <section class="plain">
-    <h2>Smaller files</h2>
-    <ul class="list">
-      <li><a href="https://github.com/MohamedMostafa010/Metasploitable2_Pentest_46Findings">46 findings on Metasploitable 2</a><p>A team penetration test I led, with remediation guidance.</p></li>
-      <li><a href="https://github.com/MohamedMostafa010/IoTCPS-AI-IDS">IoTCPS-AI-IDS</a><p>A neural network that separates attacks from normal IoT traffic.</p></li>
-      <li><a href="https://github.com/MohamedMostafa010/SSH_Honeypot_Project_Pshitt">SSH honeypot on Azure</a><p>Self-initiated. Reports attacker IPs to AbuseIPDB.</p></li>
-      <li><a href="https://github.com/MohamedMostafa010/C2Lab">C2Lab</a><p>Self-initiated. A Sliver C2 server and two bots on Azure, with traffic captured for detection.</p></li>
-    </ul>
+    <h2><i class="fab fa-github" aria-hidden="true"></i>There's more on my GitHub</h2>
+    <p class="more">These three cases are only the start. Come see the attack labs, the honeypots waiting for intruders, and the models learning to spot what doesn't belong.</p>
+    <a class="button" href="https://github.com/MohamedMostafa010"><i class="fab fa-github" aria-hidden="true"></i>Visit my GitHub</a>
   </section>
 
   <section class="plain" id="writing">
-    <h2>Writing</h2>
-    <ul class="list">
-      <li><a href="https://meetcyber.net/malware-analysis-report-static-and-dynamic-analysis-of-an-emotet-trickbot-sample-7534065e0d83">Static and dynamic analysis of an Emotet/Trickbot sample</a><p>Packed sections, a copy dropped into AppData, and contact with known malicious IPs.</p></li>
-      <li><a href="https://meetcyber.net/detection-engineering-lab-kql-and-eql-powered-windows-security-rules-with-elk-b6563e229932">Detection engineering lab: Windows rules in ELK with KQL and EQL</a><p>Account changes, privilege escalation, credential access and brute force, each rule confirmed firing in testing.</p></li>
-      <li><a href="https://meetcyber.net/building-an-automated-threat-intelligence-workflow-with-n8n-virustotal-and-gemini-ai-4e1094c1bfee">Automated threat intelligence with n8n, VirusTotal and Gemini</a><p>Alert IPs checked and written up by email, and where the model falls short.</p></li>
-      <li><a href="https://meetcyber.net/buffer-overflow-attack-lab-a-hands-on-journey-through-software-security-1403d055267c">Buffer overflow attack lab</a><p>Shellcode and reverse shells, then what ASLR and StackGuard change.</p></li>
+    <h2><i class="fab fa-medium" aria-hidden="true"></i>Security writing</h2>
+    <ul class="list posts">
+      <li>
+        <a href="https://meetcyber.net/malware-analysis-report-static-and-dynamic-analysis-of-an-emotet-trickbot-sample-7534065e0d83" tabindex="-1" aria-hidden="true"><img src="https://miro.medium.com/v2/resize:fit:1200/1*dhD4iECXhCGQLbiunoyVFg.png" alt="" loading="lazy"></a>
+        <div><a href="https://meetcyber.net/malware-analysis-report-static-and-dynamic-analysis-of-an-emotet-trickbot-sample-7534065e0d83">Static and dynamic analysis of an Emotet/Trickbot sample</a><p>Packed sections, a copy dropped into AppData, and contact with known malicious IPs.</p></div>
+      </li>
+      <li>
+        <a href="https://meetcyber.net/detection-engineering-lab-kql-and-eql-powered-windows-security-rules-with-elk-b6563e229932" tabindex="-1" aria-hidden="true"><img src="https://miro.medium.com/v2/resize:fit:1200/1*idOlxW6ApNq3HFDaJAuPXQ.png" alt="" loading="lazy"></a>
+        <div><a href="https://meetcyber.net/detection-engineering-lab-kql-and-eql-powered-windows-security-rules-with-elk-b6563e229932">Detection engineering lab: Windows rules in ELK with KQL and EQL</a><p>Account changes, privilege escalation, credential access and brute force, each rule confirmed firing in testing.</p></div>
+      </li>
+      <li>
+        <a href="https://meetcyber.net/building-an-automated-threat-intelligence-workflow-with-n8n-virustotal-and-gemini-ai-4e1094c1bfee" tabindex="-1" aria-hidden="true"><img src="https://miro.medium.com/v2/resize:fit:1200/1*mPVfgXEHTLbSHtl2w26jBQ.png" alt="" loading="lazy"></a>
+        <div><a href="https://meetcyber.net/building-an-automated-threat-intelligence-workflow-with-n8n-virustotal-and-gemini-ai-4e1094c1bfee">Automated threat intelligence with n8n, VirusTotal and Gemini</a><p>Alert IPs checked and written up by email, and where the model falls short.</p></div>
+      </li>
+      <li>
+        <a href="https://meetcyber.net/buffer-overflow-attack-lab-a-hands-on-journey-through-software-security-1403d055267c" tabindex="-1" aria-hidden="true"><img src="https://miro.medium.com/v2/resize:fit:1200/1*Fh-NwRlWaUpbwPlTdrn5fw.png" alt="" loading="lazy"></a>
+        <div><a href="https://meetcyber.net/buffer-overflow-attack-lab-a-hands-on-journey-through-software-security-1403d055267c">Buffer overflow attack lab</a><p>Shellcode and reverse shells, then what ASLR and StackGuard change.</p></div>
+      </li>
     </ul>
+    <p class="after"><a href="https://medium.com/@mohamedmostafa10110"><i class="fab fa-medium" aria-hidden="true"></i>Read the rest of my articles on Medium</a></p>
     <div class="two">
       <div>
         <h3>Teaching</h3>
@@ -272,7 +291,7 @@ Decision Threshold: 35.93%</pre>
 
   <section class="plain">
     <h2>Proof of study</h2>
-    <p>Also in the top 1% on <a href="https://tryhackme.com/p/mohamedmostafa11">TryHackMe</a>.</p>
+    <p>Also in the top 1% on <img class="thm" src="https://tryhackme.com/img/favicon.png" alt=""><a href="https://tryhackme.com/p/mohamedmostafa11">TryHackMe</a>.</p>
     <div class="certs">
       <figure>
         <a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2"><img src="assets/eCIR.jpg" alt="eCIR certificate from INE Security" loading="lazy"></a>
